@@ -1,1 +1,7 @@
+let compass = {
+    "N": "North",
+    "S": "South",
+    "E": "East",
+    "W": "West"
+};
 
