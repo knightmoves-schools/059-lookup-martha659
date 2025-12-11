@@ -1,7 +1,7 @@
-let compass = {
-    "N": "North",
-    "S": "South",
-    "E": "East",
-    "W": "West"
+const directions = {
+    N: "North",
+    S: "South",
+    E: "East",
+    W: "West"
 };
 
